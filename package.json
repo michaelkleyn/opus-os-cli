@@ -1,0 +1,59 @@
+{
+  "name": "opus-os-cli",
+  "version": "1.0.0",
+  "description": "Installation and setup wizard for OPUS-OS - Your personal AI operating system",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "opus-os": "./bin/opus-os.js"
+  },
+  "scripts": {
+    "start": "node bin/opus-os.js",
+    "dev": "node --watch bin/opus-os.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "assistant",
+    "opus",
+    "claude",
+    "cli",
+    "installer",
+    "setup",
+    "automation",
+    "macos"
+  ],
+  "author": "Michael Kleyn",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "execa": "^8.0.1",
+    "figlet": "^1.7.0",
+    "fs-extra": "^11.2.0",
+    "ink": "^5.0.0",
+    "ink-big-text": "^2.0.0",
+    "ink-gradient": "^3.0.0",
+    "ink-select-input": "^6.0.0",
+    "ink-spinner": "^5.0.0",
+    "ink-text-input": "^6.0.0",
+    "ora": "^8.0.0",
+    "play-sound": "^1.1.6",
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/michaelkleyn/opus-os-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/michaelkleyn/opus-os-cli/issues"
+  },
+  "homepage": "https://github.com/michaelkleyn/opus-os-cli#readme"
+}
